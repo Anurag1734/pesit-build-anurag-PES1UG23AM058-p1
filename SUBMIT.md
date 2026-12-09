@@ -38,8 +38,6 @@ The first time I tried to run the app it didn't start, because some of the Pytho
 
 ## What I would do with more time
 
-## What I would do with more time
-
 - **Validate business assumptions:** Confirm with the operations team whether the retry limit means three total attempts or three retries after the initial attempt. Under the latter interpretation, SF1004 and SF1007 would change from *Return to seller* to *Retry tomorrow*.
 
 - **Support daily ingestion:** Add a file uploader so each evening's CSV can be loaded without manually replacing the existing file in `data/`.
