@@ -18,3 +18,8 @@ col2.metric(RETURN, (view["decision"] == RETURN).sum())
 col3.metric(ESCALATE, (view["decision"] == ESCALATE).sum())
 
 st.dataframe(view, hide_index=True)
+
+st.subheader("Attempt history")
+shipment = st.selectbox("Shipment", view["shipment_id"])
+history = attempts[attempts["shipment_id"] == shipment]
+st.dataframe(history[["attempted_at", "hub", "outcome"]], hide_index=True)
